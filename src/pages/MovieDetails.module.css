@@ -1,0 +1,6 @@
+.movie-card{display: flex;}
+.green{background-color: green;color: #fff;padding: 5px 10px; display: inline-block; border-radius: 6px;}
+.orange{background-color: orange;color: #fff;padding: 5px 10px; display: inline-block; border-radius: 6px;}
+.btn{min-width: 120px;}
+.primaryBtn{background-color: green;color: #fff;padding: 5px 10px; display: inline-block; border-radius: 6px;}
+.SeconderyBtn{background-color: orange;color: #fff;padding: 5px 10px; display: inline-block; border-radius: 6px;}

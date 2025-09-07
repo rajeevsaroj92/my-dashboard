@@ -1,0 +1,23 @@
+*{
+  box-sizing: border-box;
+}
+body{
+  margin: 0;
+  padding-left: 60px;
+  transition: all 0.3s ease;
+}
+body.isOpen{
+  padding-left: 250px;
+}
+.sidebar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9;
+}
+.loder {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
